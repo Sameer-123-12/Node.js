@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Pakistan ka capital kaunsa hai?",
+    "options": ["Karachi", "Lahore", "Islamabad", "Peshawar"],
+    "Answer": 2
+  },
+  {
+    "question": "Hamare solar system ka sab se bara sayara kaunsa hai?",
+    "options": ["Earth", "Jupiter", "Saturn", "Mars"],
+    "Answer": 1
+  },
+  {
+    "question": "H2O ka matlab kya hai?",
+    "options": ["Hydrogen", "Oxygen", "Pani (Water)", "Namak"],
+    "Answer": 2
+  },
+  {
+    "question": "Shair-e-Mashriq kis ko kaha jata hai?",
+    "options": ["Quaid-e-Azam", "Allama Iqbal", "Faiz Ahmed Faiz", "Mirza Ghalib"],
+    "Answer": 1
+  },
+  {
+    "question": "Leap year ma kitne din hote hain?",
+    "options": ["365", "364", "366", "367"],
+    "Answer": 2
+  },
+  {
+    "question": "Duniya ka sab se bara samandar kaunsa hai?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "Answer": 3
+  },
+  {
+    "question": "HTML ka full form kya hai?",
+    "options": [
+      "HyperText Markup Language",
+      "High Tech Modern Language",
+      "HyperText Machine Language",
+      "Home Tool Markup Language"
+    ],
+    "Answer": 0
+  },
+  {
+    "question": "Zameen par sab se tez daurne wala janwar kaunsa hai?",
+    "options": ["Sher", "Cheetah", "Ghora", "Hiran"],
+    "Answer": 1
+  },
+  {
+    "question": "Pakistan kis saal azad hua?",
+    "options": ["1945", "1946", "1947", "1948"],
+    "Answer": 2
+  },
+  {
+    "question": "144 ka square root kya hai?",
+    "options": ["10", "11", "12", "14"],
+    "Answer": 2
+  }
+]
